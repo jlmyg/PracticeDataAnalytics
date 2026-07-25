@@ -18,32 +18,28 @@ This project applies software quality assurance (QA) and reliability engineering
 
 ## Stack & Requirements
 
-* Python 3.10 or higher
+* Python 3.9 or higher
 * Libraries: pandas, streamlit
 
 ---
 
 ## Setup & Execution Guide
 
-### 1. Clone the Repository
-git clone git@github.com:YOUR_USERNAME/YOUR_REPO_NAME.git
-cd YOUR_REPO_NAME
+### Clone the Repository
 
-### 2. Set Up Virtual Environment & Dependencies
+### Set Up Virtual Environment & Dependencies
 python3 -m venv venv
 
 # On macOS / Linux:
 source venv/bin/activate
 # On Windows (PowerShell):
-# .\venv\Scripts\Activate.ps1
+.\venv\Scripts\Activate.ps1
 
-# Install required packages
-pip install pandas streamlit
+# Install the requirements
+pip install requirements.txt
 
-### 3. Save Requirements File
-pip freeze > requirements.txt
 
-### 4. Run the Streamlit Dashboard
+### Run the Streamlit Dashboard
 streamlit run app.py
 
 Note: Running streamlit run app.py will automatically trigger the clean_data.py data processing pipeline on startup.
