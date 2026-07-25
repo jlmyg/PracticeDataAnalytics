@@ -1,0 +1,201 @@
+user_id,name,email,signup_date,last_active_date,course_name,course_status,activity_count,account_source
+1199,Wei Silva,wei.silva@icloud.com,2025-09-07,2025-09-27,POCUS Fundamentals,in_progress,5,self_signup
+1188,Ravi Ali,ravi.ali5@hotmail.com,2026-01-02,2026-01-07,POCUS Fundamentals,not_started,0,self_signup
+1001,Wei Santos,wei.santos18@gmail.com,2026-01-15,2026-03-27,Cardiac Ultrasound,completed,17,referral
+1119,David Mendoza,david.mendoza50@yahoo.com,2025-12-24,2026-02-24,POCUS Fundamentals,not_started,0,bulk_import
+1180,Aisha Kim,aisha.kim56@clinic-partner.org,2025-02-17,,Cardiac Ultrasound,not_started,0,bulk_import
+1018,Miguel Patel,miguel.patel65@icloud.com,2025-11-17,2026-02-02,Lung Ultrasound,not_started,0,self_signup
+1146,Test User10,user49608@guerrillamail.com,2025-05-31,,Lung Ultrasound,not_started,0,self_signup
+1189,Priya Nguyen,priya.nguyen@outlook.com,2025-06-23,2025-07-13,Lung Ultrasound,in_progress,1,self_signup
+1116,Noah Mendoza,noah.mendoza18@gmail.com,2025-11-03,2026-03-14,Ob-Gyn POCUS,not_started,0,self_signup
+1197,Ines Rossi,ines.rossi@hotmail.com,2025-05-20,2025-06-09,Cardiac Ultrasound,in_progress,9,self_signup
+1062,Fatima Ito,fatima.ito54@icloud.com,2025-11-09,2026-06-15,Ob-Gyn POCUS,completed,32,self_signup
+1114,Fatima Patel,fatima.patel20@hotmail.com,2025-08-25,2026-04-25,FAST Exam Certification,completed,44,referral
+1163,Priya Patel,priya.patel4@clinic-partner.org,2025-12-05,,Lung Ultrasound,not_started,0,bulk_import
+1190,Priya Nguyen,priya.nguyen3@outlook.com,2025-08-14,2025-08-19,Ob-Gyn POCUS,not_started,0,self_signup
+1017,Wei Silva,wei.silva93@outlook.com,2025-08-11,2025-09-21,Lung Ultrasound,in_progress,3,admin_created
+1138,Test User2,user28449@mailinator.com,2025-05-31,,Ob-Gyn POCUS,not_started,0,self_signup
+1166,Yuki Bakr,yuki.bakr96@clinic-partner.org,2025-02-28,,Cardiac Ultrasound,not_started,0,bulk_import
+1013,Fatima Lopez,fatima.lopez75@hotmail.com,2025-10-03,2025-12-10,Ob-Gyn POCUS,not_started,0,admin_created
+1096,Wei Kim,wei.kim81@gmail.com,2025-07-25,2025-11-28,Lung Ultrasound,completed,39,self_signup
+1195,Priya Fernandez,priya.fernandez@gmail.com,2025-12-12,2026-01-01,MSK Ultrasound,in_progress,5,self_signup
+1127,Priya Kim,priya.kim88@yahoo.com,2025-07-15,2025-07-20,Lung Ultrasound,completed,0,bulk_import
+1155,Test User19,user23022@10minutemail.com,2025-05-31,,Vascular Access Basics,not_started,0,self_signup
+1032,Noah Santos,noah.santos55@icloud.com,2025-07-19,2025-09-25,MSK Ultrasound,in_progress,21,referral
+1069,John Kim,john.kim60@hotmail.com,2025-08-01,2025-11-14,Abdominal Scanning,in_progress,37,self_signup
+1151,Test User15,user95841@tempmail.io,2025-05-31,,MSK Ultrasound,not_started,0,self_signup
+1094,Liam Reyes,liam.reyes17@hotmail.com,2025-01-28,2025-06-19,POCUS Fundamentals,in_progress,47,self_signup
+1067,Miguel Ito,miguel.ito10@outlook.com,2025-11-17,2026-01-18,FAST Exam Certification,in_progress,31,self_signup
+1035,Priya Kim,priya.kim31@hotmail.com,2025-11-01,2025-11-19,Abdominal Scanning,not_started,0,self_signup
+1152,Test User16,user90694@guerrillamail.com,2025-05-31,,FAST Exam Certification,not_started,0,self_signup
+1141,Test User5,user69609@10minutemail.com,2025-05-31,,FAST Exam Certification,not_started,0,self_signup
+1156,Test User20,user17936@guerrillamail.com,2025-05-31,,Abdominal Scanning,not_started,0,self_signup
+1043,Miguel Ito,miguel.ito82@hotmail.com,2025-05-09,2025-12-27,POCUS Fundamentals,completed,8,self_signup
+1056,Aisha Torres,aisha.torres16@outlook.com,2025-11-16,2026-02-05,FAST Exam Certification,not_started,0,admin_created
+1007,Ravi Mendoza,ravi.mendoza30@outlook.com,2025-12-27,2026-01-14,Abdominal Scanning,completed,45,self_signup
+1106,Aisha Ali,aisha.ali76@gmail.com,2025-12-12,2026-07-15,FAST Exam Certification,not_started,0,referral
+1085,Fatima Kim,fatima.kim97@hotmail.com,2025-05-23,2026-01-04,Ob-Gyn POCUS,in_progress,18,admin_created
+1047,Ana Mendoza,ana.mendoza14@outlook.com,2025-12-16,2026-02-18,Ob-Gyn POCUS,not_started,0,admin_created
+1004,Ravi Nguyen,ravi.nguyen55@outlook.com,2025-01-04,2025-07-18,Lung Ultrasound,completed,47,self_signup
+1095,Ravi Silva,ravi.silva24@gmail.com,2025-08-29,2025-12-30,MSK Ultrasound,in_progress,24,self_signup
+1187,Ravi Ali,ravi.ali@hotmail.com,2025-10-15,2025-11-04,POCUS Fundamentals,in_progress,10,self_signup
+1130,Liam Rossi,liam.rossi50@hotmail.com,2025-06-04,2025-06-06,Abdominal Scanning,completed,0,self_signup
+1074,Aisha Diaz,aisha.diaz7@outlook.com,2025-03-11,2025-10-19,Vascular Access Basics,in_progress,14,bulk_import
+1176,Chloe Mendoza,chloe.mendoza58@clinic-partner.org,2025-08-09,,Abdominal Scanning,not_started,0,bulk_import
+1186,Carlos Ito,carlos.ito2@yahoo.com,2025-04-18,2025-04-23,FAST Exam Certification,not_started,0,self_signup
+1024,Fatima Kim,fatima.kim71@yahoo.com,2025-06-23,2025-06-29,Abdominal Scanning,not_started,0,admin_created
+1174,Noah Fernandez,noah.fernandez38@clinic-partner.org,2025-09-29,,MSK Ultrasound,not_started,0,bulk_import
+1109,David Patel,david.patel64@outlook.com,2025-03-24,2025-06-17,Ob-Gyn POCUS,in_progress,47,referral
+1049,David Diaz,david.diaz32@outlook.com,2025-12-09,2026-07-19,Cardiac Ultrasound,not_started,0,self_signup
+1185,Carlos Ito,carlos.ito@yahoo.com,2025-02-25,2025-03-17,Vascular Access Basics,in_progress,9,self_signup
+1051,Fatima Santos,fatima.santos36@gmail.com,2025-12-04,2026-01-23,Vascular Access Basics,in_progress,24,self_signup
+1029,David Patel,david.patel58@yahoo.com,2025-05-08,2025-06-27,Lung Ultrasound,completed,37,bulk_import
+1182,Ana Garcia,ana.garcia2@icloud.com,2025-04-08,2025-04-13,Ob-Gyn POCUS,not_started,0,self_signup
+1016,Chloe Santos,chloe.santos69@outlook.com,2025-12-15,2026-06-18,Vascular Access Basics,completed,46,referral
+1003,Chloe Mendoza,chloe.mendoza70@hotmail.com,2026-01-02,2026-06-18,MSK Ultrasound,not_started,0,self_signup
+1105,Omar Kim,omar.kim42@icloud.com,2025-11-03,2025-11-14,POCUS Fundamentals,in_progress,50,self_signup
+1070,Yuki Kaur,yuki.kaur3@icloud.com,2026-01-30,2026-06-29,MSK Ultrasound,not_started,0,bulk_import
+1033,Carlos Mendoza,carlos.mendoza95@icloud.com,2025-06-01,2025-07-27,Vascular Access Basics,completed,40,self_signup
+1108,Ravi Diaz,ravi.diaz61@outlook.com,2025-11-22,2026-06-19,Vascular Access Basics,in_progress,8,bulk_import
+1177,Yuki Torres,yuki.torres52@clinic-partner.org,2025-08-21,,Ob-Gyn POCUS,not_started,0,bulk_import
+1022,Chloe Cruz,chloe.cruz55@yahoo.com,2025-05-16,2025-09-29,Abdominal Scanning,not_started,0,admin_created
+1054,Yuki Fernandez,yuki.fernandez74@yahoo.com,2025-09-19,2025-10-19,POCUS Fundamentals,in_progress,60,self_signup
+1068,David Torres,david.torres30@hotmail.com,2025-10-04,2025-10-25,Lung Ultrasound,completed,12,referral
+1052,Miguel Kaur,miguel.kaur43@gmail.com,2025-12-14,2026-07-18,FAST Exam Certification,not_started,0,self_signup
+1014,Ana Ali,ana.ali97@gmail.com,2025-03-12,2025-07-21,Lung Ultrasound,in_progress,8,self_signup
+1072,Grace Ali,grace.ali50@outlook.com,2025-05-20,2025-09-09,Ob-Gyn POCUS,in_progress,4,referral
+1121,Carlos Bakr,carlos.bakr57@gmail.com,2025-06-19,2025-06-20,POCUS Fundamentals,completed,0,bulk_import
+1101,Sofia Reyes,sofia.reyes37@hotmail.com,2025-04-29,2025-07-12,Abdominal Scanning,not_started,0,self_signup
+1125,Priya Silva,priya.silva42@gmail.com,2025-01-15,2025-01-16,Vascular Access Basics,completed,0,bulk_import
+1150,Test User14,user86983@mailinator.com,2025-05-31,,Ob-Gyn POCUS,not_started,0,self_signup
+1160,Test User24,user18992@fakeinbox.net,2025-05-31,,Abdominal Scanning,not_started,0,self_signup
+1025,Maria Kim,maria.kim9@gmail.com,2025-12-29,2026-06-09,Cardiac Ultrasound,completed,17,self_signup
+1142,Test User6,user86619@guerrillamail.com,2025-05-31,,Vascular Access Basics,not_started,0,self_signup
+1159,Test User23,user53713@mailinator.com,2025-05-31,,Abdominal Scanning,not_started,0,self_signup
+1071,Maria Brown,maria.brown54@icloud.com,2025-06-02,2025-12-12,Abdominal Scanning,in_progress,57,referral
+1179,Ana Garcia,ana.garcia61@clinic-partner.org,2025-12-18,,Cardiac Ultrasound,not_started,0,bulk_import
+1168,Omar Bakr,omar.bakr79@clinic-partner.org,2025-04-24,,POCUS Fundamentals,not_started,0,bulk_import
+1133,Ines Brown,ines.brown80@outlook.com,2025-04-23,2025-04-25,Cardiac Ultrasound,completed,0,self_signup
+1077,Maria Ali,maria.ali20@yahoo.com,2025-04-13,2025-11-14,MSK Ultrasound,completed,42,self_signup
+1079,Priya Silva,priya.silva74@hotmail.com,2025-02-25,2025-07-24,Abdominal Scanning,completed,22,bulk_import
+1012,John Ito,john.ito59@yahoo.com,2025-07-22,2026-03-06,Lung Ultrasound,not_started,0,self_signup
+1089,Aisha Silva,aisha.silva32@outlook.com,2025-04-24,2025-08-06,Vascular Access Basics,not_started,0,referral
+1037,Liam Mendoza,liam.mendoza34@hotmail.com,2025-12-09,2026-06-11,FAST Exam Certification,in_progress,18,self_signup
+1048,Ines Garcia,ines.garcia23@hotmail.com,2025-05-02,2025-12-10,Lung Ultrasound,completed,54,self_signup
+1092,John Mendoza,john.mendoza76@icloud.com,2026-01-14,2026-05-18,FAST Exam Certification,in_progress,49,admin_created
+1178,Wei Torres,wei.torres41@clinic-partner.org,2025-08-07,,FAST Exam Certification,not_started,0,bulk_import
+1167,Grace Rossi,grace.rossi47@clinic-partner.org,2026-02-03,,Cardiac Ultrasound,not_started,0,bulk_import
+1115,Miguel Nguyen,miguel.nguyen32@hotmail.com,2025-08-01,2026-03-03,Lung Ultrasound,in_progress,33,admin_created
+1040,Sofia Cruz,sofia.cruz91@outlook.com,2025-08-13,2026-03-15,POCUS Fundamentals,not_started,0,admin_created
+1120,David Ito,david.ito85@yahoo.com,2025-12-28,2026-08-19,POCUS Fundamentals,in_progress,27,bulk_import
+1065,Carlos Rossi,carlos.rossi77@outlook.com,2025-12-08,2026-04-23,Ob-Gyn POCUS,not_started,0,bulk_import
+1046,Ana Chen,ana.chen6@outlook.com,2025-10-10,2025-11-17,POCUS Fundamentals,in_progress,11,self_signup
+1008,Wei Kaur,wei.kaur47@yahoo.com,2025-05-23,2025-09-17,Vascular Access Basics,not_started,0,self_signup
+1076,Grace Santos,grace.santos29@gmail.com,2026-01-19,2026-06-07,POCUS Fundamentals,completed,25,referral
+1194,Omar Torres,omar.torres1@yahoo.com,2025-08-27,2025-09-01,Lung Ultrasound,not_started,0,self_signup
+1039,Aisha Lopez,aisha.lopez45@gmail.com,2025-04-20,2025-08-28,Vascular Access Basics,in_progress,11,self_signup
+1149,Test User13,user60940@guerrillamail.com,2025-05-31,,Ob-Gyn POCUS,not_started,0,self_signup
+1100,Priya Ali,priya.ali1@hotmail.com,2025-03-30,2025-08-19,MSK Ultrasound,completed,13,bulk_import
+1183,Ana Diaz,ana.diaz@gmail.com,2025-05-28,2025-06-17,Vascular Access Basics,in_progress,5,self_signup
+1009,John Nguyen,john.nguyen83@gmail.com,2025-12-26,2026-08-23,Lung Ultrasound,not_started,0,admin_created
+1143,Test User7,user24201@mailinator.com,2025-05-31,,POCUS Fundamentals,not_started,0,self_signup
+1124,Fatima Silva,fatima.silva56@gmail.com,2025-04-27,2025-04-28,MSK Ultrasound,completed,0,self_signup
+1041,Chloe Silva,chloe.silva15@gmail.com,2025-12-06,2026-01-02,Lung Ultrasound,completed,19,referral
+1117,David Bakr,david.bakr93@outlook.com,2025-05-17,2025-12-14,MSK Ultrasound,completed,21,admin_created
+1042,Liam Silva,liam.silva44@yahoo.com,2025-11-06,2025-12-30,FAST Exam Certification,not_started,0,referral
+1145,Test User9,user94889@tempmail.io,2025-05-31,,MSK Ultrasound,not_started,0,self_signup
+1082,Aisha Bakr,aisha.bakr54@hotmail.com,2025-11-28,2026-02-24,Ob-Gyn POCUS,completed,57,self_signup
+1083,Ana Rossi,ana.rossi94@icloud.com,2025-12-29,2026-02-07,FAST Exam Certification,in_progress,14,referral
+1113,Ines Ali,ines.ali2@icloud.com,2025-12-30,2026-02-09,Cardiac Ultrasound,in_progress,38,bulk_import
+1088,Fatima Diaz,fatima.diaz61@hotmail.com,2025-09-08,2026-01-29,POCUS Fundamentals,completed,47,bulk_import
+1058,Priya Fernandez,priya.fernandez1@outlook.com,2025-10-19,2026-01-05,Abdominal Scanning,in_progress,38,self_signup
+1162,Liam Garcia,liam.garcia70@clinic-partner.org,2025-03-08,,FAST Exam Certification,not_started,0,bulk_import
+1122,Carlos Diaz,carlos.diaz61@outlook.com,2025-03-21,2025-03-22,Ob-Gyn POCUS,completed,0,bulk_import
+1073,Priya Rossi,priya.rossi4@hotmail.com,2025-03-07,2025-08-14,POCUS Fundamentals,not_started,0,admin_created
+1097,Ravi Silva,ravi.silva98@hotmail.com,2025-02-13,2025-04-18,Abdominal Scanning,completed,38,admin_created
+1060,Miguel Ito,miguel.ito11@outlook.com,2026-01-12,2026-02-25,Vascular Access Basics,not_started,0,admin_created
+1064,Fatima Cruz,fatima.cruz72@yahoo.com,2025-12-23,2026-05-05,MSK Ultrasound,in_progress,6,self_signup
+1169,Miguel Silva,miguel.silva83@clinic-partner.org,2025-08-23,,POCUS Fundamentals,not_started,0,bulk_import
+1099,Ines Patel,ines.patel28@outlook.com,2026-01-26,2026-03-21,Cardiac Ultrasound,not_started,0,referral
+1126,Ana Diaz,ana.diaz68@hotmail.com,2025-03-16,2025-03-18,Lung Ultrasound,completed,0,self_signup
+1010,Chloe Ali,chloe.ali82@icloud.com,2025-03-25,2025-07-22,Vascular Access Basics,in_progress,20,self_signup
+1158,Test User22,user94109@fakeinbox.net,2025-05-31,,POCUS Fundamentals,not_started,0,self_signup
+1123,Aisha Torres,aisha.torres41@hotmail.com,2025-10-01,2025-10-05,Cardiac Ultrasound,completed,0,self_signup
+1184,Ana Diaz,ana.diaz2@gmail.com,2025-08-04,2025-08-09,Abdominal Scanning,not_started,0,self_signup
+1140,Test User4,user11824@10minutemail.com,2025-05-31,,Cardiac Ultrasound,not_started,0,self_signup
+1196,Priya Fernandez,priya.fernandez7@gmail.com,2026-01-16,2026-01-21,MSK Ultrasound,not_started,0,self_signup
+1200,Wei Silva,wei.silva4@icloud.com,2025-11-09,2025-11-14,Ob-Gyn POCUS,not_started,0,self_signup
+1026,Miguel Ali,miguel.ali70@yahoo.com,2025-05-23,2025-11-11,MSK Ultrasound,in_progress,16,referral
+1193,Omar Torres,omar.torres@yahoo.com,2025-07-09,2025-07-29,Cardiac Ultrasound,in_progress,6,self_signup
+1132,Liam Santos,liam.santos78@hotmail.com,2025-10-17,2025-10-18,Abdominal Scanning,completed,0,bulk_import
+1027,Fatima Ito,fatima.ito85@hotmail.com,2025-07-28,2025-09-15,Ob-Gyn POCUS,completed,9,self_signup
+1061,Aisha Ali,aisha.ali26@yahoo.com,2025-12-11,2026-03-01,POCUS Fundamentals,completed,54,self_signup
+1038,Omar Torres,omar.torres59@icloud.com,2026-01-20,2026-09-17,Cardiac Ultrasound,completed,3,admin_created
+1134,James Silva,james.silva75@outlook.com,2025-08-14,2025-08-15,Cardiac Ultrasound,completed,0,self_signup
+1090,Grace Lopez,grace.lopez71@outlook.com,2025-09-29,2025-12-27,MSK Ultrasound,in_progress,50,self_signup
+1050,Noah Reyes,noah.reyes59@outlook.com,2025-08-29,2025-10-25,Abdominal Scanning,completed,55,self_signup
+1139,Test User3,user83048@10minutemail.com,2025-05-31,,Ob-Gyn POCUS,not_started,0,self_signup
+1136,Test User0,user43681@guerrillamail.com,2025-05-31,,FAST Exam Certification,not_started,0,self_signup
+1161,Fatima Torres,fatima.torres19@clinic-partner.org,2026-02-01,,POCUS Fundamentals,not_started,0,bulk_import
+1131,Noah Chen,noah.chen38@outlook.com,2025-07-03,2025-07-08,Ob-Gyn POCUS,completed,0,self_signup
+1170,James Ito,james.ito55@clinic-partner.org,2025-07-25,,Cardiac Ultrasound,not_started,0,bulk_import
+1157,Test User21,user26011@guerrillamail.com,2025-05-31,,Abdominal Scanning,not_started,0,self_signup
+1086,David Santos,david.santos63@yahoo.com,2025-09-11,2026-04-17,FAST Exam Certification,in_progress,14,self_signup
+1057,Yuki Torres,yuki.torres17@yahoo.com,2025-07-26,2026-01-21,Ob-Gyn POCUS,in_progress,38,bulk_import
+1087,David Nguyen,david.nguyen2@icloud.com,2025-11-02,2026-05-01,Cardiac Ultrasound,in_progress,38,self_signup
+1080,Aisha Chen,aisha.chen32@gmail.com,2025-12-20,2026-07-21,FAST Exam Certification,not_started,0,referral
+1175,Miguel Fernandez,miguel.fernandez13@clinic-partner.org,2025-08-09,,Cardiac Ultrasound,not_started,0,bulk_import
+1021,Aisha Ito,aisha.ito99@yahoo.com,2025-02-05,2025-08-19,MSK Ultrasound,not_started,0,self_signup
+1135,Sofia Torres,sofia.torres26@yahoo.com,2025-08-01,2025-08-03,FAST Exam Certification,completed,0,bulk_import
+1103,Liam Garcia,liam.garcia40@icloud.com,2025-02-06,2025-02-22,FAST Exam Certification,completed,53,referral
+1153,Test User17,user14288@10minutemail.com,2025-05-31,,MSK Ultrasound,not_started,0,self_signup
+1063,Grace Kaur,grace.kaur89@gmail.com,2025-05-05,2025-06-12,Ob-Gyn POCUS,not_started,0,self_signup
+1028,Yuki Rossi,yuki.rossi84@gmail.com,2026-01-09,2026-01-23,Ob-Gyn POCUS,not_started,0,self_signup
+1173,Ines Chen,ines.chen92@clinic-partner.org,2025-10-08,,Vascular Access Basics,not_started,0,bulk_import
+1023,Sofia Kaur,sofia.kaur67@hotmail.com,2025-12-10,2026-05-26,Abdominal Scanning,in_progress,31,self_signup
+1093,Wei Mendoza,wei.mendoza39@gmail.com,2025-06-01,2025-07-30,Lung Ultrasound,in_progress,14,referral
+1171,Grace Rossi,grace.rossi11@clinic-partner.org,2025-02-07,,Vascular Access Basics,not_started,0,bulk_import
+1044,Maria Torres,maria.torres34@yahoo.com,2026-01-30,2026-03-05,MSK Ultrasound,not_started,0,referral
+1191,Aisha Garcia,aisha.garcia@gmail.com,2025-02-16,2025-03-08,Abdominal Scanning,in_progress,9,self_signup
+1006,James Rossi,james.rossi71@outlook.com,2025-10-02,2025-11-03,Vascular Access Basics,in_progress,8,referral
+1165,Maria Cruz,maria.cruz7@clinic-partner.org,2025-05-16,,Lung Ultrasound,not_started,0,bulk_import
+1030,Liam Rossi,liam.rossi71@gmail.com,2025-05-08,2025-12-18,POCUS Fundamentals,completed,31,self_signup
+1192,Aisha Garcia,aisha.garcia7@gmail.com,2025-05-04,2025-05-09,Ob-Gyn POCUS,not_started,0,self_signup
+1107,Ravi Reyes,ravi.reyes67@hotmail.com,2026-01-26,2026-08-08,Lung Ultrasound,completed,33,self_signup
+1164,Maria Brown,maria.brown76@clinic-partner.org,2025-05-02,,Vascular Access Basics,not_started,0,bulk_import
+1104,Omar Patel,omar.patel52@outlook.com,2025-08-28,2026-02-21,MSK Ultrasound,in_progress,47,admin_created
+1147,Test User11,user15943@tempmail.io,2025-05-31,,MSK Ultrasound,not_started,0,self_signup
+1110,Chloe Reyes,chloe.reyes42@gmail.com,2025-08-21,2025-09-13,POCUS Fundamentals,in_progress,19,bulk_import
+1148,Test User12,user25220@tempmail.io,2025-05-31,,Lung Ultrasound,not_started,0,self_signup
+1081,Ines Patel,ines.patel69@hotmail.com,2025-10-17,2026-05-06,Vascular Access Basics,completed,25,referral
+1020,Maria Patel,maria.patel8@yahoo.com,2025-07-05,2026-02-15,Cardiac Ultrasound,in_progress,18,admin_created
+1118,Carlos Rossi,carlos.rossi71@icloud.com,2025-10-03,2026-02-04,MSK Ultrasound,in_progress,24,bulk_import
+1005,John Torres,john.torres46@outlook.com,2025-02-22,2025-03-18,FAST Exam Certification,in_progress,9,admin_created
+1112,James Mendoza,james.mendoza57@hotmail.com,2025-05-17,2025-10-05,POCUS Fundamentals,completed,21,self_signup
+1011,James Ali,james.ali35@gmail.com,2025-01-17,2025-08-12,Vascular Access Basics,in_progress,28,self_signup
+1102,Liam Chen,liam.chen15@icloud.com,2025-12-05,2026-06-29,Lung Ultrasound,completed,30,self_signup
+1019,Ana Cruz,ana.cruz1@icloud.com,2025-10-04,2026-06-06,MSK Ultrasound,not_started,0,self_signup
+1091,Liam Silva,liam.silva25@outlook.com,2025-05-09,2025-07-08,Lung Ultrasound,completed,49,self_signup
+1172,Ines Garcia,ines.garcia17@clinic-partner.org,2025-02-03,,FAST Exam Certification,not_started,0,bulk_import
+1144,Test User8,user91205@fakeinbox.net,2025-05-31,,Abdominal Scanning,not_started,0,self_signup
+1129,Chloe Cruz,chloe.cruz45@icloud.com,2025-02-07,2025-02-11,Ob-Gyn POCUS,completed,0,bulk_import
+1059,Yuki Chen,yuki.chen57@hotmail.com,2025-11-07,2026-04-24,Abdominal Scanning,in_progress,32,referral
+1181,Ana Garcia,ana.garcia@icloud.com,2025-01-31,2025-02-20,Vascular Access Basics,in_progress,9,self_signup
+1137,Test User1,user54396@tempmail.io,2025-05-31,,Cardiac Ultrasound,not_started,0,self_signup
+1098,Miguel Kaur,miguel.kaur76@hotmail.com,2025-08-19,2026-04-09,POCUS Fundamentals,in_progress,22,self_signup
+1034,James Reyes,james.reyes68@yahoo.com,2025-10-27,2026-02-27,Cardiac Ultrasound,not_started,0,self_signup
+1045,Chloe Diaz,chloe.diaz89@yahoo.com,2025-10-15,2025-10-18,POCUS Fundamentals,completed,7,admin_created
+1111,Chloe Rossi,chloe.rossi47@icloud.com,2025-07-31,2025-08-14,MSK Ultrasound,completed,36,bulk_import
+1128,Fatima Rossi,fatima.rossi33@gmail.com,2025-05-11,2025-05-15,FAST Exam Certification,completed,0,bulk_import
+1198,Ines Rossi,ines.rossi6@hotmail.com,2025-07-02,2025-07-07,Ob-Gyn POCUS,not_started,0,self_signup
+1031,Aisha Ali,aisha.ali28@hotmail.com,2025-03-27,2025-07-10,Lung Ultrasound,in_progress,33,self_signup
+1084,Ines Lopez,ines.lopez94@icloud.com,2026-02-01,2026-06-05,Vascular Access Basics,in_progress,30,self_signup
+1075,John Rossi,john.rossi97@hotmail.com,2025-06-17,2025-09-12,Cardiac Ultrasound,in_progress,20,self_signup
+1066,Chloe Rossi,chloe.rossi34@yahoo.com,2025-03-23,2025-09-30,FAST Exam Certification,in_progress,31,referral
+1036,Ravi Fernandez,ravi.fernandez85@icloud.com,2025-01-21,2025-06-29,Vascular Access Basics,completed,29,admin_created
+1055,Yuki Santos,yuki.santos88@yahoo.com,2025-09-24,2026-05-19,Ob-Gyn POCUS,not_started,0,self_signup
+1078,Wei Chen,wei.chen33@outlook.com,2025-04-22,2025-08-20,Cardiac Ultrasound,not_started,0,self_signup
+1053,Priya Chen,priya.chen56@outlook.com,2025-05-16,2025-05-26,Vascular Access Basics,completed,41,referral
+1002,Ravi Diaz,ravi.diaz30@icloud.com,2025-01-17,2025-01-25,POCUS Fundamentals,completed,16,admin_created
+1015,Priya Diaz,priya.diaz77@hotmail.com,2025-11-02,2025-11-19,FAST Exam Certification,in_progress,27,admin_created
+1154,Test User18,user68287@mailinator.com,2025-05-31,,Vascular Access Basics,not_started,0,self_signup
